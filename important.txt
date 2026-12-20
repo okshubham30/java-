@@ -1,0 +1,389 @@
+# Java Day 3 – Bonus Concepts Revision Notes
+
+## 1. Pre-Increment and Post-Increment
+
+### Post-Increment (`a++`)
+Post-increment means first use the current value and then increase it by 1.
+
+Example:
+```java
+int a = 5;
+
+System.out.println(a++);
+System.out.println(a);
+```
+
+Output:
+```text
+5
+6
+```
+
+Explanation:
+- Initially, a = 5.
+- First, 5 is printed.
+- Then a is increased to 6.
+
+### Pre-Increment (`++a`)
+Pre-increment means first increase the value by 1 and then use it.
+
+Example:
+```java
+int a = 5;
+
+System.out.println(++a);
+System.out.println(a);
+```
+
+Output:
+```text
+6
+6
+```
+
+### Difference
+
+| Post-Increment | Pre-Increment |
+|---|---|
+| a++ | ++a |
+| Use first, increment later | Increment first, use later |
+| Prints old value | Prints updated value |
+
+The same concept applies to decrement:
+- `a--` = Post-decrement.
+- `--a` = Pre-decrement.
+
+---
+
+## 2. Logical NOT Operator (!)
+
+Definition: The NOT operator reverses a boolean value.
+
+Truth table:
+
+| Original Value | NOT Result |
+|---|---|
+| true | false |
+| false | true |
+
+Example:
+```java
+boolean result = true;
+
+System.out.println(!result);
+```
+
+Output:
+```text
+false
+```
+
+Remember:
+- `!true` = false
+- `!false` = true
+
+Java boolean values are true and false, not 1 and 0.
+
+---
+
+## 3. Short-Circuit Evaluation (&& and ||)
+
+Definition: Short-circuit evaluation means Java sometimes skips evaluating the second condition when the first condition already determines the result.
+
+### A. Short-Circuit AND (&&)
+
+If the first condition is false, Java does not evaluate the second condition.
+
+Example:
+```java
+int a = 10;
+
+System.out.println(a < 5 && ++a > 5);
+System.out.println(a);
+```
+
+Output:
+```text
+false
+10
+```
+
+Explanation:
+1. a < 5 is false.
+2. AND requires both conditions to be true.
+3. Java skips the second condition.
+4. Therefore, a remains 10.
+
+### B. Short-Circuit OR (||)
+
+If the first condition is true, Java does not evaluate the second condition.
+
+Example:
+```java
+int a = 10;
+
+System.out.println(a > 5 || ++a > 10);
+System.out.println(a);
+```
+
+Output:
+```text
+true
+10
+```
+
+Explanation:
+1. a > 5 is true.
+2. OR needs only one true condition.
+3. Java skips the second condition.
+4. Therefore, a remains 10.
+
+---
+
+## 4. Bitwise Operators
+
+Definition: Bitwise operators perform operations on individual bits of integer values.
+
+Important operators:
+
+| Operator | Name |
+|---|---|
+| & | Bitwise AND |
+| \| | Bitwise OR |
+| ^ | Bitwise XOR |
+| ~ | Bitwise Complement |
+| << | Left Shift |
+| >> | Signed Right Shift |
+| >>> | Unsigned Right Shift |
+
+Example:
+```java
+int a = 5;
+int b = 3;
+
+System.out.println(a & b);
+System.out.println(a | b);
+System.out.println(a ^ b);
+```
+
+Output:
+```text
+1
+7
+6
+```
+
+Binary explanation:
+
+```text
+5 = 101
+3 = 011
+```
+
+AND:
+```text
+101
+011
+---
+001 = 1
+```
+
+OR:
+```text
+101
+011
+---
+111 = 7
+```
+
+XOR:
+```text
+101
+011
+---
+110 = 6
+```
+
+---
+
+## 5. Ternary Operator (? :)
+
+Definition: The ternary operator is a shortcut for writing simple if-else conditions.
+
+Syntax:
+```java
+condition ? expression1 : expression2;
+```
+
+Example:
+```java
+int age = 20;
+
+String result = (age >= 18) ? "Eligible" : "Not Eligible";
+
+System.out.println(result);
+```
+
+Output:
+```text
+Eligible
+```
+
+Explanation:
+- If the condition is true, the first expression executes.
+- If the condition is false, the second expression executes.
+
+---
+
+## 6. Operator Precedence
+
+Definition: Operator precedence determines which operator is evaluated first in an expression.
+
+Example:
+```java
+int result = 10 + 5 * 2;
+
+System.out.println(result);
+```
+
+Output:
+```text
+20
+```
+
+Explanation:
+1. Multiplication happens first: 5 × 2 = 10.
+2. Addition happens next: 10 + 10 = 20.
+
+Parentheses have higher precedence:
+
+```java
+int result = (10 + 5) * 2;
+
+System.out.println(result);
+```
+
+Output:
+```text
+30
+```
+
+### Associativity
+
+Definition: Associativity determines the direction of evaluation when operators have the same precedence.
+
+Example:
+```java
+int result = 10 - 5 - 2;
+
+System.out.println(result);
+```
+
+Output:
+```text
+3
+```
+
+Explanation:
+```text
+(10 - 5) - 2
+5 - 2
+3
+```
+
+Subtraction is left-associative.
+
+---
+
+## 7. Compound Assignment Operators
+
+Compound assignment operators combine an operation with assignment.
+
+| Operator | Equivalent |
+|---|---|
+| a += 5 | a = a + 5 |
+| a -= 5 | a = a - 5 |
+| a *= 5 | a = a * 5 |
+| a /= 5 | a = a / 5 |
+| a %= 5 | a = a % 5 |
+
+Example:
+```java
+int a = 10;
+
+a += 5;
+
+System.out.println(a);
+```
+
+Output:
+```text
+15
+```
+
+Important: A compound assignment expression evaluates to the updated value.
+
+Example:
+```java
+int a = 10;
+
+int result = a += 5;
+
+System.out.println(result);
+```
+
+Output:
+```text
+15
+```
+
+---
+
+## 8. Important Interview Questions
+
+**Q1. What is the difference between a++ and ++a?**
+
+Answer: a++ uses the current value before incrementing, whereas ++a increments the value before using it.
+
+**Q2. What is short-circuit evaluation?**
+
+Answer: It is a process in which Java skips evaluating the second condition if the first condition already determines the result.
+
+**Q3. What is the use of the ternary operator?**
+
+Answer: It provides a shorter way to write simple if-else expressions.
+
+**Q4. What is operator precedence?**
+
+Answer: It determines the order in which operators are evaluated in an expression.
+
+**Q5. What is associativity?**
+
+Answer: It determines the direction of evaluation when operators have the same precedence.
+
+**Q6. What does the NOT operator do?**
+
+Answer: It reverses a boolean value from true to false or false to true.
+
+---
+
+## Quick Revision
+
+| Concept | Remember |
+|---|---|
+| a++ | Use first, then increment |
+| ++a | Increment first, then use |
+| a-- | Use first, then decrement |
+| --a | Decrement first, then use |
+| ! | Reverse boolean value |
+| && | Both conditions must be true |
+| \|\| | At least one condition must be true |
+| & | Bitwise AND |
+| \| | Bitwise OR |
+| ^ | Bitwise XOR |
+| ?: | Ternary operator |
+| += | Add and assign |
+| Precedence | Which operator executes first |
+| Associativity | Direction of evaluation |
+
+**Important:** Always trace the value of each variable step by step when solving output-based questions.
