@@ -44,29 +44,33 @@ some important concepts for revision
 24. **nextDouble():** Reads a double value from user input.
 25. **JVM Memory:** Java uses memory areas such as stack and heap to manage program execution and objects.
 
-# Java Day 3 – Bonus Concepts (One-Liners)
+Java Day 3 – Bonus Concepts (One-Liners)
+1. Pre-Increment (++a): Increases the value first, then uses it.
+2. Post-Increment (a++): Uses the current value first, then increases it.
+3. Pre-Decrement (--a): Decreases the value first, then uses it.
+4. Post-Decrement (a--): Uses the current value first, then decreases it.
+5. Logical NOT (!): Reverses a boolean value (true ↔ false).
+6. Short-Circuit AND (&&): Skips the second condition if the first is false.
+7. Short-Circuit OR (||): Skips the second condition if the first is true.
+8. Bitwise Operators: Perform operations on individual bits of integer values.
+9. Ternary Operator (?): A short way to write simple if-else conditions.
+10. Operator Precedence: Determines which operator is evaluated first.
+11. Associativity: Determines the direction of evaluation when operators have the same precedence.
+12. Compound Assignment: Combines an operation with assignment (e.g., a += 5).
 
-1. **Pre-Increment (++a):** Increases the value first, then uses it.
 
-2. **Post-Increment (a++):** Uses the current value first, then increases it.
-
-3. **Pre-Decrement (--a):** Decreases the value first, then uses it.
-
-4. **Post-Decrement (a--):** Uses the current value first, then decreases it.
-
-5. **Logical NOT (!):** Reverses a boolean value (true ↔ false).
-
-6. **Short-Circuit AND (&&):** Skips the second condition if the first is false.
-
-7. **Short-Circuit OR (||):** Skips the second condition if the first is true.
-
-8. **Bitwise Operators:** Perform operations on individual bits of integer values.
-
-9. **Ternary Operator (?:):** A short way to write simple if-else conditions.
-
-10. **Operator Precedence:** Determines which operator is evaluated first.
-
-11. **Associativity:** Determines the direction of evaluation when operators have the same precedence.
-
-12. **Compound Assignment:** Combines an operation with assignment (e.g., `a += 5`).
-
+Java Day 4 – Conditional Statements (One-Liners)
+1. Conditional Statements: Execute code based on whether a condition is true or false.
+2. if Statement: Executes a block of code when the condition is true.
+3. if-else Statement: Executes one block if the condition is true, otherwise another block.
+4. else-if Ladder: Checks multiple conditions one by one.
+5. Nested if: An if statement written inside another if statement.
+6. switch Statement: Selects one block of code from multiple cases.
+7. case: Defines a possible matching value inside a switch statement.
+8. break: Terminates the current switch case or loop.
+9. default: Executes when no switch case matches.
+10. Fall-Through: Allows execution to continue into the next switch case when break is missing.
+11. equals(): Compares the actual contents of two String objects.
+12. == Operator: Compares primitive values or checks whether two object references are the same.
+13. Boolean Expression: An expression that produces either true or false.
+14. Condition: An expression used to make a decision in a program.
