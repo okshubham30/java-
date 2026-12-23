@@ -44,19 +44,36 @@ some important concepts for revision
 24. **nextDouble():** Reads a double value from user input.
 25. **JVM Memory:** Java uses memory areas such as stack and heap to manage program execution and objects.
 
-Java Day 3 – Bonus Concepts (One-Liners)
-1. Pre-Increment (++a): Increases the value first, then uses it.
-2. Post-Increment (a++): Uses the current value first, then increases it.
-3. Pre-Decrement (--a): Decreases the value first, then uses it.
-4. Post-Decrement (a--): Uses the current value first, then decreases it.
-5. Logical NOT (!): Reverses a boolean value (true ↔ false).
-6. Short-Circuit AND (&&): Skips the second condition if the first is false.
-7. Short-Circuit OR (||): Skips the second condition if the first is true.
-8. Bitwise Operators: Perform operations on individual bits of integer values.
-9. Ternary Operator (?): A short way to write simple if-else conditions.
-10. Operator Precedence: Determines which operator is evaluated first.
-11. Associativity: Determines the direction of evaluation when operators have the same precedence.
-12. Compound Assignment: Combines an operation with assignment (e.g., a += 5).
+Java Day 3 – Operators (One-Liners)
+1. Operators: Symbols used to perform operations on variables and values.
+2. Arithmetic Operators: Perform mathematical operations like addition, subtraction, multiplication, division and modulus.
+3. Addition (+): Adds two values.
+4. Subtraction (-): Subtracts one value from another.
+5. Multiplication (*): Multiplies two values.
+6. Division (/): Divides one value by another.
+7. Modulus (%): Returns the remainder after division.
+8. Relational Operators: Compare two values and return a boolean result.
+9. Equality Operator (==): Checks whether two primitive values are equal.
+10. Inequality Operator (!=): Checks whether two values are not equal.
+11. Logical Operators: Combine or reverse boolean conditions.
+12. Logical AND (&&): Returns true when both conditions are true.
+13. Logical OR (||): Returns true when at least one condition is true.
+14. Assignment Operator (=): Assigns a value to a variable.
+15. Unary Operators: Operate on a single operand.
+16. Increment (++): Increases a variable's value by 1.
+17. Decrement (--): Decreases a variable's value by 1.
+18. Pre-Increment (++a): Increases the value first, then uses it.
+19. Post-Increment (a++): Uses the current value first, then increases it.
+20. Pre-Decrement (--a): Decreases the value first, then uses it.
+21. Post-Decrement (a--): Uses the current value first, then decreases it.
+22. Logical NOT (!): Reverses a boolean value.
+23. Short-Circuit AND (&&): Skips the second condition if the first is false.
+24. Short-Circuit OR (||): Skips the second condition if the first is true.
+25. Bitwise Operators: Perform operations on individual bits of integer values.
+26. Ternary Operator (?:): A short way to write simple if-else conditions.
+27. Operator Precedence: Determines which operator is evaluated first.
+28. Associativity: Determines the direction of evaluation when operators have the same precedence.
+29. Compound Assignment: Combines an operation with assignment (e.g., a += 5).
 
 
 Java Day 4 – Conditional Statements (One-Liners)
@@ -74,3 +91,22 @@ Java Day 4 – Conditional Statements (One-Liners)
 12. == Operator: Compares primitive values or checks whether two object references are the same.
 13. Boolean Expression: An expression that produces either true or false.
 14. Condition: An expression used to make a decision in a program.
+
+Java Day 5 – Loops (One-Liners)
+1. Loop: Executes a block of code repeatedly while a condition allows it.
+2. for Loop: Repeats code using initialization, condition and update.
+3. while Loop: Repeats code while the condition is true.
+4. do-while Loop: Executes the code at least once before checking the condition.
+5. Initialization: Sets the starting value of a loop variable.
+6. Condition: Determines whether a loop should continue or stop.
+7. Update: Increases or decreases the loop variable.
+8. Iteration: One complete execution of a loop.
+9. Nested Loop: A loop written inside another loop.
+10. Infinite Loop: A loop that continues indefinitely because its condition never becomes false.
+11. break: Immediately terminates the current loop.
+12. continue: Skips the current iteration and moves to the next iteration.
+13. Entry-Controlled Loop: Checks the condition before executing the loop body.
+14. Exit-Controlled Loop: Checks the condition after executing the loop body.
+15. Loop Body: The block of code executed repeatedly inside a loop.
+16. Counter Variable: A variable used to track the number of loop iterations.
+17. Accumulator Variable: A variable used to store a running total, such as a sum.

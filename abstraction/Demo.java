@@ -16,6 +16,9 @@
                 }
             }
 
+
+            // low level abstraction
+
 class car{
     
   void start(){
@@ -31,3 +34,5 @@ class car{
       System.out.println("the car is stop");
     }
 }
+
+// high level abstaction  -- demo2 

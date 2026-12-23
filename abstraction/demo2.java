@@ -32,7 +32,7 @@ abstract class car{
 class FuelCar extends car{
 
     void drive(){
-        System.out.println("fuel car is running");
+        System.out.println("fuel car is running");  
     }
         void accelerate(){
         System.out.println("fuel car is accelerate");
@@ -51,9 +51,9 @@ class FuelCar extends car{
 
 class ElectricCar extends car{
 
-    // void drive(){
-    //     System.out.println("electriccar car is running");
-    // }
+    void drive(){
+        System.out.println("electriccar car is running");  // CHILD CLASS HAVE MORE PRIORITY 
+    }
         void accelerate(){
         System.out.println("Electric car is accelerate");
     }
