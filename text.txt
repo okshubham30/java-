@@ -110,3 +110,21 @@ Java Day 5 – Loops (One-Liners)
 15. Loop Body: The block of code executed repeatedly inside a loop.
 16. Counter Variable: A variable used to track the number of loop iterations.
 17. Accumulator Variable: A variable used to store a running total, such as a sum.
+
+
+Day 6 – One-Liners
+1. Method: A block of code designed to perform a specific task.
+2. Method Declaration: Defining a method with its name, return type and parameters.
+3. Method Calling: Executing a method using its name.
+4. Method Definition: The complete implementation of a method.
+5. Parameter: A variable declared inside a method definition.
+6. Argument: An actual value passed to a method.
+7. Return Type: Specifies the type of value a method returns.
+8. void: A return type that indicates no value is returned.
+9. return: A keyword used to send a value back from a method.
+10. Method Overloading: Defining multiple methods with the same name but different parameter lists.
+11. Recursion: A technique in which a method calls itself.
+12. Base Condition: A condition that stops recursive calls.
+13. Local Variable: A variable declared inside a method or block.
+14. static Method: A method that belongs to the class rather than an individual object.
+15. Code Reusability: Using existing code multiple times without rewriting it.

@@ -3,6 +3,8 @@ class noio{
 
         Greet();
         Sum(5,7);
+
+        add(5,6)
     
     }
     static void Greet(){
@@ -14,5 +16,9 @@ class noio{
        int Sum = a + b;
         System.out.println(Sum);
         return Sum;
+    }
+
+    static void add(int a, int b){
+        System.out.println(a +  b);
     }
 }
